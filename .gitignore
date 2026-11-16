@@ -1,0 +1,9 @@
+# Build output
+/compliancychecker
+/compliancyChecker
+*.zip
+root@*
+dylano@*
+
+# OS files
+.DS_Store
